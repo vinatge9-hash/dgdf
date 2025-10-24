@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="PawLux Services: Nutrition Plans, Training & Behavior, Wellness Checks. Personalization with transparent pricing." />
+  <meta property="og:title" content="PawLux — Services" />
+  <meta property="og:description" content="Nutrition, training, and wellness services tailored to your dog's needs." />
+  <meta property="og:image" content="/images/og-pawlux-services.png" />
+  <meta name="theme-color" content="#F59E8B" />
+  <title>PawLux — Services</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: { extend: { colors: {
+        primary: { DEFAULT: '#F59E8B', 500: '#F59E8B' },
+        secondary: { DEFAULT: '#3B82F6' }
+      }, fontFamily: {
+        display: ['Playfair Display','serif'], heading: ['Montserrat',' sans-serif'], body: ['Inter','system-ui']
+      }} }
+    };
+  </script>
+  <style>
+    .gradient-text { background: linear-gradient(135deg, #F59E8B 0%, #3B82F6 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  </style>
+</head>
+<body class="antialiased text-neutral-900">
+  <header class="fixed w-full z-40 bg-white/75 backdrop-blur-md shadow-md">
+    <nav class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
+      <a href="/" class="text-2xl font-display">PawLux</a>
+      <div class="hidden md:flex items-center gap-6">
+        <a href="/" class="text-neutral-700">Home</a>
+        <a href="#services" class="text-neutral-700">Services</a>
+        <a href="#testimonials" class="text-neutral-700">Testimonials</a>
+        <a href="#booking" class="bg-primary text-white px-4 py-2 rounded-full">Book Now</a>
+      </div>
+      <button class="md:hidden" aria-label="Open menu">Menu</button>
+    </nav>
+  </header>
+
+  <main id="main" class="pt-20">
+    <!-- HERO -->
+    <section id="hero" class="relative bg-white/90 overflow-hidden">
+      <div class="max-w-7xl mx-auto px-6 py-16 md:py-28 grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+        <div>
+          <h1 class="text-3xl md:text-5xl font-display font-bold mb-4">Personalized dog care made simple</h1>
+          <p class="text-neutral-600 mb-6">Nutrition, training, and wellness services tailored to your dog's unique needs.</p>
+          <a href="#booking" class="inline-block bg-gradient-to-r from-primary to-secondary text-white px-6 py-3 rounded-full font-semibold">Start with a care assessment</a>
+        </div>
+        <div class="hidden md:block" aria-label="Illustration of services">
+          <img src="/images/services-hero.png" alt="Illustration of PawLux services" class="w-full h-auto" />
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES GRID -->
+    <section id="service-grid" class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl font-heading font-bold">Our Services</h2>
+          <p class="text-neutral-600">Nutrition plans, training & behavior, and wellness checks—personalized to your dog.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Nutrition Plans -->
+          <article class="bg-white rounded-2xl shadow-md p-6 border border-neutral-200 hover:shadow-xl transition-shadow duration-300">
+            <div class="flex items-center justify-center w-12 h-12 rounded-lg bg-gradient-to-br from-primary to-secondary text-white mb-4 mx-auto">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18" /><path d="M12 3v18" /></svg>
+            </div>
+            <h3 class="text-lg font-heading font-semibold mb-2">Nutrition Plans</h3>
+            <p class="text-neutral-600 mb-4">Customized meals and supplements for optimal health.</p>
+            <p class="text-sm text-neutral-500">From $29/week</p>
+          </article>
+          <!-- Training & Behavior -->
+          <article class="bg-white rounded-2xl shadow-md p-6 border border-neutral-200 hover:shadow-xl transition-shadow duration-300">
+            <div class="flex items-center justify-center w-12 h-12 rounded-lg bg-gradient-to-br from-primary to-secondary text-white mb-4 mx-auto">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h16" /><path d="M12 4v16" /></svg>
+            </div>
+            <h3 class="text-lg font-heading font-semibold mb-2">Training & Behavior</h3>
+            <p class="text-neutral-600 mb-4">Positive reinforcement coaching for lasting change.</p>
+            <p class="text-sm text-neutral-500">From $59/session</p>
+          </article>
+          <!-- Wellness Checks -->
+          <article class="bg-white rounded-2xl shadow-md p-6 border border-neutral-200 hover:shadow-xl transition-shadow duration-300">
+            <div class="flex items-center justify-center w-12 h-12 rounded-lg bg-gradient-to-br from-primary to-secondary text-white mb-4 mx-auto">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 12h12" /><path d="M12 6v12" /></svg>
+            </div>
+            <h3 class="text-lg font-heading font-semibold mb-2">Wellness Checks</h3>
+            <p class="text-neutral-600 mb-4">Vet-led wellness & preventive care for ongoing vitality.</p>
+            <p class="text-sm text-neutral-500">From $19/visit</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking CTA -->
+    <section id="booking" aria-label="Booking" class="py-14 bg-neutral-50">
+      <div class="max-w-4xl mx-auto text-center px-6">
+        <h3 class="text-2xl font-heading font-semibold mb-2">Book a care assessment</h3>
+        <p class="text-neutral-600 mb-6">Transparent pricing and quick start. No commitment for first visit.</p>
+        <a href="/contact.html" class="inline-block bg-primary text-white px-8 py-4 rounded-full font-semibold">Book Now</a>
+      </div>
+    </section>
+
+    <!-- Testimonials carousel-ish -->
+    <section id="testimonials" aria-label="Client testimonials" class="py-12 bg-white">
+      <div class="max-w-4xl mx-auto px-6 text-center">
+        <h4 class="text-2xl font-heading font-semibold mb-4">What families say</h4>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <blockquote class="bg-white rounded-xl p-5 shadow-sm">
+            <p class="mb-2">"PawLux made Luna's nutrition easy to follow. We see real results."</p>
+            <div class="flex items-center justify-center gap-2 mt-2">
+              <img src="/images/clients/jane.jpg" alt="Jane and Luna" class="w-6 h-6 rounded-full" />
+              <span class="text-sm">Jane D.</span>
+            </div>
+          </blockquote>
+          <blockquote class="bg-white rounded-xl p-5 shadow-sm">
+            <p class="mb-2">"The plan is personalized and simple to maintain."</p>
+            <div class="flex items-center justify-center gap-2 mt-2">
+              <img src="/images/clients/mike.jpg" alt="Mike and Scout" class="w-6 h-6 rounded-full" />
+              <span class="text-sm">Mike S.</span>
+            </div>
+          </blockquote>
+          <blockquote class="bg-white rounded-xl p-5 shadow-sm">
+            <p class="mb-2">"Trustworthy guidance that actually makes a difference."</p>
+            <div class="flex items-center justify-center gap-2 mt-2">
+              <img src="/images/clients/sara.jpg" alt="Sara and Bella" class="w-6 h-6 rounded-full" />
+              <span class="text-sm">Sara P.</span>
+            </div>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-neutral-900 text-white py-8" aria-label="Footer">
+    <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-4">
+      <div class="flex items-center gap-3"><span class="font-bold">PawLux</span><span class="text-sm text-neutral-300">Premium Dog Care</span></div>
+      <div class="flex gap-4">
+        <a href="https://instagram.com/pawlux" aria-label="Instagram">Instagram</a>
+        <a href="https://facebook.com/pawlux" aria-label="Facebook">Facebook</a>
+        <a href="https://twitter.com/pawlux" aria-label="X">X</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Simple anchor offset for fixed header
+    if (typeof window !== 'undefined') {
+      const shift = 72;
+      document.querySelectorAll('a[href^="#"]').forEach(a => {
+        a.addEventListener('click', (e) => {
+          const target = document.querySelector(a.getAttribute('href'));
+          if (target) {
+            e.preventDefault();
+            const top = target.offsetTop - shift;
+            window.scrollTo({ top, behavior: 'smooth' });
+          }
+        });
+      });
+    }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "PawLux",
+    "url": "https://pawlux.example.com",
+    "logo": "https://pawlux.example.com/images/logo.png",
+    "description": "A premium, science-informed dog care platform delivering personalized nutrition, training, and wellness services with a warm, trustworthy experience.",
+    "sameAs": [
+      "https://instagram.com/pawlux",
+      "https://facebook.com/pawlux",
+      "https://twitter.com/pawlux"
+    ]
+  }
+  </script>
+</body>
+</html>
