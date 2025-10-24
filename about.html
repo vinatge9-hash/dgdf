@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="PawLux: the story of science, care, and canine joy. Meet the people behind the premium dog-care platform." />
+  <meta property="og:title" content="PawLux — About" />
+  <meta property="og:description" content="Discover the PawLux story: veterinary science blended with everyday compassion for premium dog care." />
+  <meta property="og:image" content="/images/og-pawlux-about.png" />
+  <meta name="theme-color" content="#F59E8B" />
+  <title>PawLux — About</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .gradient-text { background: linear-gradient(135deg, #F59E8B 0%, #3B82F6 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  </style>
+</head>
+<body class="antialiased text-neutral-900">
+  <header class="fixed w-full z-40 bg-white/75 backdrop-blur-md shadow-md">
+    <nav class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
+      <a href="/" class="text-2xl font-display">PawLux</a>
+      <div class="hidden md:flex items-center gap-6">
+        <a href="/" class="text-neutral-700">Home</a>
+        <a href="/services.html" class="text-neutral-700">Services</a>
+        <a href="#team" class="text-neutral-700">Team</a>
+        <a href="#values" class="text-neutral-700">Commitments</a>
+      </div>
+      <button class="md:hidden" aria-label="Open menu">Menu</button>
+    </nav>
+  </header>
+
+  <main id="main" class="pt-20">
+    <!-- HERO / STORY -->
+    <section id="hero" class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-6 text-center">
+        <h1 class="text-4xl md:text-5xl font-display font-bold mb-4 gradient-text">Our story: science, care, and canine joy</h1>
+        <p class="text-neutral-600 mb-8">We blend veterinary insights with everyday compassion to create premium dog care that’s trustworthy and warm.</p>
+        <div class="flex justify-center gap-4 mb-6">
+          <a href="#team" class="bg-primary text-white px-6 py-3 rounded-full font-semibold">Meet the team</a>
+          <a href="#values" class="border-2 border-primary text-primary px-6 py-3 rounded-full font-semibold">Our commitments</a>
+        </div>
+        <img src="/images/timeline.png" alt="PawLux timeline" class="mx-auto w-full max-w-3xl rounded-xl shadow" />
+      </div>
+    </section>
+
+    <!-- TEAM -->
+    <section id="team" aria-label="Team" class="py-16 bg-neutral-50">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-8">
+          <h2 class="text-2xl font-heading font-semibold mb-2">People behind the brand</h2>
+          <p class="text-neutral-600">Veterinary science and compassionate care professionals dedicated to canine health.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <article class="bg-white rounded-xl shadow-md p-6 flex flex-col items-center text-center">
+            <img src="/images/team/ava.jpg" alt="Dr. Ava Chen" class="w-20 h-20 rounded-full mb-4" />
+            <h3 class="font-heading font-semibold mb-1">Dr. Ava Chen</h3>
+            <span class="text-sm text-neutral-600">Veterinarian</span>
+            <p class="text-sm text-neutral-600 mt-2">Bringing evidence-based veterinary science to everyday care.</p>
+          </article>
+          <article class="bg-white rounded-xl shadow-md p-6 flex flex-col items-center text-center">
+            <img src="/images/team/jordan.jpg" alt="Jordan Lee" class="w-20 h-20 rounded-full mb-4" />
+            <h3 class="font-heading font-semibold mb-1">Jordan Lee</h3>
+            <span class="text-sm text-neutral-600">Behavior Specialist</span>
+            <p class="text-sm text-neutral-600 mt-2">Masters in animal behavior with a kind approach.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- VALUES -->
+    <section id="values" aria-label="Commitments" class="py-12 bg-white">
+      <div class="max-w-4xl mx-auto px-6">
+        <h2 class="text-2xl font-heading font-semibold mb-4 text-center">Commitments you can trust</h2>
+        <ul class="list-none space-y-3 text-neutral-700 max-w-md mx-auto">
+          <li class="flex items-center gap-2"><span aria-hidden="true">✅</span> Transparency in pricing</li>
+          <li class="flex items-center gap-2"><span aria-hidden="true">✅</span> Vet-backed nutrition</li>
+          <li class="flex items-center gap-2"><span aria-hidden="true">✅</span> Kind, humane training</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-neutral-900 text-white py-8" aria-label="Footer">
+    <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-4">
+      <div class="flex items-center gap-3"><span class="font-bold">PawLux</span><span class="text-sm text-neutral-300">Premium Dog Care</span></div>
+      <div class="flex gap-4">
+        <a href="https://instagram.com/pawlux" aria-label="Instagram">Instagram</a>
+        <a href="https://facebook.com/pawlux" aria-label="Facebook">Facebook</a>
+        <a href="https://twitter.com/pawlux" aria-label="X">X</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Fixed header shadow on scroll for depth
+    const header = document.querySelector('header');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 20) header.classList.add('bg-white/75', 'backdrop-blur-md', 'shadow-md');
+      else header.classList.remove('bg-white/75', 'backdrop-blur-md', 'shadow-md');
+    });
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "PawLux",
+    "url": "https://pawlux.example.com",
+    "logo": "https://pawlux.example.com/images/logo.png",
+    "description": "A premium, science-informed dog care platform delivering personalized nutrition, training, and wellness services with a warm, trustworthy experience.",
+    "sameAs": [
+      "https://instagram.com/pawlux",
+      "https://facebook.com/pawlux",
+      "https://twitter.com/pawlux"
+    ]
+  }
+  </script>
+</body>
+</html>
