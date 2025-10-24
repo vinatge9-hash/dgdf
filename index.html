@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="PawLux: premium, science-informed dog care with personalized nutrition, training, and wellness. Trustworthy, warm, and luxurious." />
+  <meta property="og:title" content="PawLux — Premium Dog Care" />
+  <meta property="og:description" content="Science-backed nutrition, training, and wellness for your dog, delivered with warmth and trust." />
+  <meta property="og:image" content="/images/og-pawlux.png" />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#F59E8B" />
+  <title>PawLux — Premium Dog Care</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: { DEFAULT: '#F59E8B', 50: '#FFF6F3', 100: '#FFEDE9', 200: '#FFD6C7', 300: '#FFBDB0', 400: '#FF9A82', 500: '#F59E8B', 600: '#D57B69', 700: '#B86859', 800: '#9A5248', 900: '#7A3A36' },
+            secondary: { DEFAULT: '#3B82F6', 50: '#EBF2FF', 100: '#D6E4FF', 200: '#B8D0FF', 300: '#93BAFF', 400: '#63A0FF', 500: '#3B82F6', 600: '#2B6BE0', 700: '#2358B2', 800: '#1A458F', 900: '#122C68' },
+            accent: { DEFAULT: '#0EA5E9' }
+          },
+          fontFamily: {
+            display: ['Playfair Display', 'Georgia', 'serif'],
+            heading: ['Montserrat', 'Arial', 'sans-serif'],
+            body: ['Inter', 'ui-sans-serif', 'system-ui']
+          },
+          keyframes: {
+            'fade-in-up': { from: { opacity: '0', transform: 'translateY(20px)' }, to: { opacity: '1', transform: 'translateY(0)' } },
+            'fade-in': { from: { opacity: '0' }, to: { opacity: '1' } },
+            'slide-in-left': { from: { opacity: '0', transform: 'translateX(-20px)' }, to: { opacity: '1', transform: 'translateX(0)' } },
+            'gradientShift': { '0%': { backgroundPosition: '0% 50%' }, '50%': { backgroundPosition: '100% 50%' }, '100%': { backgroundPosition: '0% 50%' } }
+          },
+          animation: {
+            'fade-in-up': 'fadeInUp 0.8s ease-out',
+            'fade-in': 'fadeIn 0.6s ease-out',
+            'slide-in-left': 'slideInLeft 0.6s ease-out',
+            'gradient-shift': 'gradientShift 3s ease infinite'
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    /* Accessibility & utility styles */
+    :root { --focus-color: #F59E8B; }
+    .gradient-text {
+      background: linear-gradient(135deg, #F59E8B 0%, #3B82F6 100%);
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    .skip-link { position: absolute; left: 1rem; top: -9999px; background: #111; color: #fff; padding: .5rem .75rem; border-radius: .25rem; z-index: 9999; }
+    .skip-link:focus { top: 0.5rem; }
+    .glass { background: rgba(255,255,255,0.65); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); border: 1px solid rgba(255,255,255,0.6); }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+    }
+  </style>
+</head>
+<body class="antialiased text-neutral-900" style="scroll-behavior:smooth">
+  <a href="#main" class="skip-link">Skip to content</a>
+
+  <!-- Sticky navigation -->
+  <header id="site-header" class="fixed w-full z-40 top-0 left-0">
+    <nav class="relative w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex items-center justify-between bg-white/75 backdrop-blur-md shadow-md" aria-label="Main navigation">
+      <a href="/" class="text-2xl font-display tracking-tight text-primary" aria-label="PawLux home">PawLux</a>
+      <div class="hidden md:flex items-center gap-6">
+        <a href="#" class="text-neutral-700 hover:text-primary transition-colors">Home</a>
+        <a href="#services" class="text-neutral-700 hover:text-primary transition-colors">Services</a>
+        <a href="#about" class="text-neutral-700 hover:text-primary transition-colors">About</a>
+        <a href="#contact" class="text-neutral-700 hover:text-primary transition-colors">Contact</a>
+        <a href="/contact.html" class="bg-primary text-white px-5 py-2 rounded-full font-semibold hover:shadow-lg transition-all">Get Care Plan</a>
+      </div>
+      <button id="mobile-menu-button" class="md:hidden w-8 h-8 flex flex-col justify-center items-center" aria-label="Open menu">
+        <span class="block w-full h-0.5 bg-current mb-1"></span>
+        <span class="block w-full h-0.5 bg-current mb-1"></span>
+        <span class="block w-full h-0.5 bg-current"></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Mobile drawer -->
+  <div id="mobile-menu-drawer" class="fixed right-0 top-0 h-full w-72 bg-white shadow-xl transform translate-x-full transition-transform duration-300 z-50 md:hidden" aria-label="Mobile menu">
+    <div class="p-6 space-y-4">
+      <a href="#" class="block text-neutral-700">Home</a>
+      <a href="#services" class="block text-neutral-700">Services</a>
+      <a href="#about" class="block text-neutral-700">About</a>
+      <a href="#contact" class="block text-neutral-700">Contact</a>
+      <a href="/contact.html" class="block mt-2 bg-primary text-white px-4 py-2 rounded-full text-center">Get Care Plan</a>
+    </div>
+  </div>
+  <div id="mobile-menu-overlay" class="fixed inset-0 bg-black/40 opacity-0 pointer-events-none md:hidden" aria-hidden="true"></div>
+
+  <main id="main" class="pt-20">
+    <!-- HERO -->
+    <section id="hero" class="relative min-h-screen flex items-center justify-center overflow-hidden bg-gradient-to-br from-peach-100 to-blue-50">
+      <div aria-hidden="true" class="absolute inset-0">
+        <video playsinline autoplay muted loop class="w-full h-full object-cover" poster="/images/hero-pawlux-poster.jpg">
+          <source src="/videos/hero-dogs-premium.mp4" type="video/mp4" />
+        </video>
+        <div class="absolute inset-0" style="background: linear-gradient(to right, rgba(0,0,0,.6), rgba(0,0,0,.2));"></div>
+      </div>
+      <div class="relative z-10 max-w-4xl text-center px-6 py-24 md:py-40">
+        <h1 class="text-4xl md:text-6xl lg:text-7xl font-display font-black tracking-tight text-white gradient-text closed-quote mb-6" aria-label="Hero headline">Premium dog care, personalized for your best friend</h1>
+        <p class="text-xl md:text-2xl text-white/95 max-w-2xl mx-auto mb-8">Science-backed nutrition, training, and wellness delivered with warmth</p>
+        <div class="flex flex-wrap justify-center gap-4">
+          <a href="/contact.html" class="inline-flex items-center gap-2 bg-gradient-to-r from-primary to-secondary text-white px-6 py-3 rounded-full font-semibold shadow-lg hover:shadow-2xl transform transition-transform duration-300 hover:scale-105">Get a Free Assessment</a>
+          <a href="#services" class="inline-flex items-center gap-2 border-2 border-white text-white px-6 py-3 rounded-full font-semibold hover:bg-white/20 transition">See Services</a>
+        </div>
+      </div>
+      <div class="absolute bottom-6 left-1/2 -translate-x-1/2 text-white" aria-hidden="true">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="6 9 12 15 18 9"></polyline>
+        </svg>
+      </div>
+    </section>
+
+    <!-- TRUST & PROOF -->
+    <section id="trust" aria-label="Brand trust and credibility" class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center md:gap-8">
+        <div class="md:w-1/2">
+          <h2 class="text-2xl font-heading font-semibold mb-4">Trusted by Dogs and Their People</h2>
+          <p class="text-neutral-600">Vet-approved guidance, years of service, and real client success stories you can feel confident about.</p>
+        </div>
+        <div class="md:w-1/2 mt-6 md:mt-0 grid grid-cols-3 gap-6 items-center justify-items-center">
+          <div class="flex flex-col items-center gap-2 text-center px-3 py-4 rounded-xl glow bg-neutral-50 border border-neutral-200">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s-7-4.5-9-10a9 9 0 1118 0c-2 5.5-9 10-9 10z"/><circle cx="12" cy="9" r="3"/></svg>
+            <span class="text-sm font-semibold">Vet-approved</span>
+          </div>
+          <div class="flex flex-col items-center gap-2 text-center px-3 py-4 rounded-xl glow bg-neutral-50 border border-neutral-200">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14" /><path d="M5 12h14"/></svg>
+            <span class="text-sm font-semibold">10+ years</span>
+          </div>
+          <div class="flex flex-col items-center gap-2 text-center px-3 py-4 rounded-xl glow bg-neutral-50 border border-neutral-200">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4" /><path d="M7 10l5 5 5-5" /></svg>
+            <span class="text-sm font-semibold">Client testimonials</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="testimonials" aria-label="Customer testimonials" class="py-16 bg-neutral-50">
+      <div class="max-w-4xl mx-auto px-6 text-center">
+        <h3 class="text-2xl font-heading font-semibold mb-4">Loved by Dog Owners</h3>
+        <p class="text-neutral-600 mb-8">Real stories from real pets — science-backed guidance you can trust.</p>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6" aria-label="Testimonials carousel">
+          <blockquote class="bg-white rounded-2xl shadow-md p-6">
+            <p class="mb-2">"PawLux transformed Luna's nutrition and behavior. We finally have a plan that fits our life."</p>
+            <div class="flex items-center gap-2 justify-center mt-2">
+              <img src="/images/clients/jane.jpg" alt="Jane with Luna" class="w-8 h-8 rounded-full" />
+              <span class="text-sm font-semibold">Jane D.</span>
+            </div>
+          </blockquote>
+          <blockquote class="bg-white rounded-2xl shadow-md p-6">
+            <p class="mb-2">"The care plan is easy to follow and incredibly personalized."</p>
+            <div class="flex items-center gap-2 justify-center mt-2">
+              <img src="/images/clients/mike.jpg" alt="Mike with Scout" class="w-8 h-8 rounded-full" />
+              <span class="text-sm font-semibold">Mike S.</span>
+            </div>
+          </blockquote>
+          <blockquote class="bg-white rounded-2xl shadow-md p-6">
+            <p class="mb-2">"Clear, science-backed guidance I actually trust."</p>
+            <div class="flex items-center gap-2 justify-center mt-2">
+              <img src="/images/clients/sara.jpg" alt="Sara with Bella" class="w-8 h-8 rounded-full" />
+              <span class="text-sm font-semibold">Sara P.</span>
+            </div>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Final -->
+    <section id="cta-final" class="py-20 bg-gradient-to-r from-primary to-secondary text-white text-center">
+      <div class="max-w-4xl mx-auto px-6">
+        <h2 class="text-3xl md:text-4xl font-display font-bold mb-4">Ready to care for your dog with confidence?</h2>
+        <p class="mb-6">No commitment — your first consultation is free.</p>
+        <a href="/contact.html" class="inline-block bg-white text-primary px-8 py-4 rounded-full font-semibold shadow-lg hover:shadow-2xl transition">Get Started</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-neutral-900 text-white py-8" aria-label="Footer">
+    <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-6">
+      <div class="flex items-center gap-3">
+        <span class="text-xl font-bold">PawLux</span>
+        <span class="text-sm text-neutral-300">Premium Dog Care</span>
+      </div>
+      <div class="flex gap-4">
+        <a href="https://instagram.com/pawlux" aria-label="Instagram" class="hover:text-primary">Instagram</a>
+        <a href="https://facebook.com/pawlux" aria-label="Facebook" class="hover:text-primary">Facebook</a>
+        <a href="https://twitter.com/pawlux" aria-label="X (Twitter)" class="hover:text-primary">X</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu toggle
+    const btn = document.getElementById('mobile-menu-button');
+    const drawer = document.getElementById('mobile-menu-drawer');
+    const overlay = document.getElementById('mobile-menu-overlay');
+    btn?.addEventListener('click', () => {
+      const open = drawer.classList.contains('translate-x-0');
+      if (open) {
+        drawer.classList.remove('translate-x-0');
+        drawer.classList.add('translate-x-full');
+        overlay.style.opacity = '0';
+        overlay.style.pointerEvents = 'none';
+      } else {
+        drawer.classList.remove('translate-x-full');
+        drawer.classList.add('translate-x-0');
+        overlay.style.opacity = '1';
+        overlay.style.pointerEvents = 'auto';
+      }
+    });
+    overlay?.addEventListener('click', () => {
+      drawer.classList.add('translate-x-full');
+      drawer.classList.remove('translate-x-0');
+      overlay.style.opacity = '0';
+      overlay.style.pointerEvents = 'none';
+    });
+
+    // IntersectionObserver for fade-in blocks
+    const items = document.querySelectorAll('.fade-in-section, section');
+    const obs = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('is-visible');
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -20px 0px' });
+    items.forEach(it => {
+      if (!it.classList.contains('is-visible')) obs.observe(it);
+    });
+  </script>
+  <!-- JSON-LD for Local Business / Organization -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "PawLux",
+    "url": "https://pawlux.example.com",
+    "logo": "https://pawlux.example.com/images/logo.png",
+    "description": "A premium, science-informed dog care platform delivering personalized nutrition, training, and wellness services with a warm, trustworthy experience.",
+    "sameAs": [
+      "https://instagram.com/pawlux",
+      "https://facebook.com/pawlux",
+      "https://twitter.com/pawlux"
+    ]
+  }
+  </script>
+</body>
+</html>
